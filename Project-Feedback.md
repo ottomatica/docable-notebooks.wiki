@@ -4,12 +4,12 @@
 - `node-gyp` install issues.
 - Would like a way to default to Docker for all notebooks so I don’t pollute my system.
 - Example notebooks (figlet, etc.) fail on Docker. Can you detect environment support and provide a reasonable error message?
-- Installs-brew spins for a long time after clicking “Run Notebook” (appears to be waiting on ./brew.sh from command stdout). No indication of what step it’s on in the notebook though, and stdout doesn’t appear to be available in the notebook. Would be nice to see cells update as the notebook runs.
-- Is there any way to stop a notebook that’s taking a long time?
+- **Run whole notebook**. Installs-brew spins for a long time after clicking “Run Notebook” (appears to be waiting on ./brew.sh from command stdout). **No indication of what step it’s on** in the notebook though, and stdout doesn’t appear to be available in the notebook. Would be nice to see cells update as the notebook runs.
+- **Stop button**. Is there any way to stop a notebook that’s taking a long time?
 - Add protected fields for credentials.
 - ~File tree nitpick: rotate folder chevrons when the folder is open in the UI.~ [Fixed in 42946a110f](https://github.com/ottomatica/docable-notebooks/commit/42946a110f2911a536ebd5eba9b17e30c80e3de1)
 - Hide “Run Notebook” and environment selector if the notebook doesn’t contain any executable cells (or disable them, or display an appropriate warning).
-- Display a spinner while a cell is still running.
+- ~Display a spinner while a cell is still running~. [Fixed in fb4826919e](https://github.com/ottomatica/docable-notebooks/commit/fb4826919e661a7a3250a6f3399896942a31fff1)
 
 ### Nischal
 
