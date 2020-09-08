@@ -2,7 +2,7 @@
 ### Eric
 
 - `node-gyp` install issues.
-- Would like a way to default to Docker for all notebooks so I don’t pollute my system.
+- ~Would like a way to default to Docker for all notebooks so I don’t pollute my system.~ [Platform choice is sticky](https://github.com/ottomatica/docable-notebooks/commit/56647b1cb1e818eb190af92fdb9fee3f5ec64de3). 
 - Example notebooks (figlet, etc.) fail on Docker. Can you detect environment support and provide a reasonable error message?
 - **Run whole notebook**. Installs-brew spins for a long time after clicking “Run Notebook” (appears to be waiting on ./brew.sh from command stdout). **No indication of what step it’s on** in the notebook though, and stdout doesn’t appear to be available in the notebook. Would be nice to see cells update as the notebook runs.
 - **Stop button**. Is there any way to stop a notebook that’s taking a long time?
